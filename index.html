@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Vacant by Friday</title>
 <meta name="claude:search" content="A one-page website for a commercial cleanout company serving landlords and property managers. Visitors text photos of a unit to get a price. Bold brick-red look with an illustrated storefront that empties out from Monday to Friday. Also known as a landing page, small business site, or junk removal website.">
-<meta name="description" content="Commercial cleanouts for landlords and property managers in Dallas-Fort Worth. Text us photos, get one flat price, and get your space back.">
+<meta name="description" content="Commercial cleanouts for landlords and property managers in Dallas-Fort Worth. We run the lien search, clear the space, and credit you for what we can resell.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap">
 <style>
@@ -64,6 +64,22 @@ h2{font-size:clamp(28px,4.4vw,44px);line-height:1.05;font-weight:800;letter-spac
 </div></section>
 
 <style>
+.lien{background:#1d1311;color:#fbeee6}
+.file{background:#ffe3c2;color:#1d1311;border-radius:0 8px 8px 8px;padding:22px 28px 14px;position:relative;margin-top:30px}
+.file::before{content:"";position:absolute;left:0;top:-22px;width:42%;height:23px;background:#ffe3c2;border-radius:8px 8px 0 0}
+.file h3{font-size:22px;line-height:1.2}.file ul{list-style:none;margin-top:8px}.file li{padding:12px 0;border-top:1px solid #1d131133}.file li:first-child{border:0}
+.lien .fine{font-size:15px;color:#e3cbbd}
+</style>
+<section class="band lien" id="liens"><div class="in two">
+  <div><h2>We run the lien search</h2>
+    <p>Before anything gets sold, we search UCC filings for liens on what your tenant left behind. Just send us their legal name from the lease.</p>
+    <p>If something comes up, we'll show you what we found, and nothing it covers gets sold without the lender's written okay.</p>
+    <p class="fine">We search public records and share the results. It's not legal advice or a guarantee that no other claims exist.</p></div>
+  <div class="file"><h3>What you get for your records</h3>
+    <ul><li><b>Lien search results</b> for the tenant</li><li><b>Photos</b> of what was there before we touched it</li><li><b>A list</b> of what we removed</li><li><b>Photos</b> of the empty space</li></ul></div>
+</div></section>
+
+<style>
 .credit{background:var(--soft)}.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,96px);align-items:center}
 .two p{margin-top:16px;max-width:44ch}
 .quote{background:#fff;color:#1d1311;padding:24px 28px 26px;border-radius:4px;box-shadow:10px 10px 0 #1d131126}
@@ -100,6 +116,7 @@ h2{font-size:clamp(28px,4.4vw,44px);line-height:1.05;font-weight:800;letter-spac
     <li><b>Late approval.</b> After noon Monday, it's the following Friday.</li>
     <li><b>No access.</b> We need keys or someone to let us in.</li>
     <li><b>No go-ahead on the contents.</b> We need it in writing that they can be removed. Bankruptcies and abandoned units can take longer.</li>
+    <li><b>A lien.</b> If the search turns one up, those items wait for the lender's okay.</li>
     <li><b>Large spaces.</b> Warehouses and other big jobs get their own date.</li>
     <li><b>Specialty work.</b> Hazardous materials and gas, electrical, or refrigerant disconnects do too.</li>
   </ul>
