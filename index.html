@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Vacant by Friday</title>
-<meta name="claude:search" content="A one-page website for a commercial cleanout company serving landlords and property managers. Visitors text photos of a unit to get a price. Bold brick-red look with an illustrated storefront that empties out from Monday to Friday. Also known as a landing page, small business site, or junk removal website.">
+<meta name="claude:search" content="A one-page website for a commercial cleanout company serving landlords and property managers. Visitors text photos of a unit to get a price, or a tenant name to order a lien search. Bold brick-red look with an illustrated storefront that empties out from Monday to Friday. Also known as a landing page, small business site, or junk removal website.">
 <meta name="description" content="Commercial cleanouts for landlords and property managers in Dallas-Fort Worth. We run the lien search, clear the space, and credit you for what we can resell.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap">
@@ -68,6 +68,11 @@ h2{font-size:clamp(28px,4.4vw,44px);line-height:1.05;font-weight:800;letter-spac
 .file{background:#ffe3c2;color:#1d1311;border-radius:0 8px 8px 8px;padding:22px 28px 14px;position:relative;margin-top:30px}
 .file::before{content:"";position:absolute;left:0;top:-22px;width:42%;height:23px;background:#ffe3c2;border-radius:8px 8px 0 0}
 .file h3{font-size:22px;line-height:1.2}.file ul{list-style:none;margin-top:8px}.file li{padding:12px 0;border-top:1px solid #1d131133}.file li:first-child{border:0}
+.prices{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,96px);margin-top:clamp(36px,5vw,60px)}
+.prices>div{border-top:4px solid #ffc37a;padding-top:16px}.prices h3{font-size:22px;line-height:1.2}
+.prices strong{display:block;font-size:clamp(36px,5vw,52px);line-height:1.1;margin:4px 0 8px;letter-spacing:-.02em}
+.prices .btn{margin-top:18px}
+@media(max-width:600px){.prices{grid-template-columns:1fr}}
 .lien .fine{font-size:15px;color:#e3cbbd}
 </style>
 <section class="band lien" id="liens"><div class="in two">
@@ -75,8 +80,13 @@ h2{font-size:clamp(28px,4.4vw,44px);line-height:1.05;font-weight:800;letter-spac
     <p>Before anything gets sold, we search UCC filings for liens on what your tenant left behind. Just send us their legal name from the lease.</p>
     <p>If something comes up, we'll show you what we found, and nothing it covers gets sold without the lender's written okay.</p>
     <p class="fine">We search public records and share the results. It's not legal advice or a guarantee that no other claims exist.</p></div>
-  <div class="file"><h3>What you get for your records</h3>
+  <div class="file"><h3>What you get with a cleanout</h3>
     <ul><li><b>Lien search results</b> for the tenant</li><li><b>Photos</b> of what was there before we touched it</li><li><b>A list</b> of what we removed</li><li><b>Photos</b> of the empty space</li></ul></div>
+</div>
+<div class="in prices">
+  <div><h3>With a cleanout</h3><strong>Included</strong><p>We run it once you approve the job, before anything gets sold.</p></div>
+  <div><h3>Search only</h3><strong>$85</strong><p>No cleanout needed. Covers one tenant name in Texas UCC records. Extra names or other states cost more, and we'll tell you before we start.</p>
+    <a class="btn" href="sms:+14692673133?&amp;body=Hi%2C%20I%20need%20a%20lien%20search.%20Tenant%27s%20legal%20name%3A%20">Text us a tenant name</a></div>
 </div></section>
 
 <style>
@@ -90,9 +100,10 @@ h2{font-size:clamp(28px,4.4vw,44px);line-height:1.05;font-weight:800;letter-spac
 @media(max-width:600px){.two{grid-template-columns:1fr}}
 </style>
 <section class="band credit"><div class="in two">
-  <div><h2>Credit for what's left behind</h2><p>Kitchen equipment, salon chairs, fixtures, tools. If we can resell it, we take that off your price.</p></div>
+  <div><h2>Credit for what's left behind</h2><p>Kitchen equipment, salon chairs, fixtures, tools. If we can resell it, we take that off your price.</p><p>Credit depends on the lien search. If a lender has a claim on something, we'll adjust the credit before we start.</p></div>
   <dl class="quote"><small>Example quote, not a real job</small>
     <div><dt>Cleanout</dt><dd>$3,200</dd></div>
+    <div><dt>Lien search and records</dt><dd>Included</dd></div>
     <div class="minus"><dt>Equipment credit</dt><dd>-$2,000</dd></div>
     <div class="sum"><dt>You pay</dt><dd>$1,200</dd></div>
   </dl>
